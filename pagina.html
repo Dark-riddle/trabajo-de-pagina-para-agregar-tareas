@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agenda de Tareas</title>
+  <link rel="stylesheet" href="estilos.css">
+  
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h2>Agenda de Tareas</h2>
+
+  <div class="panel">
+    <input type="text" id="tareaInput" placeholder="Ingrese la tarea:">
+
+    <select id="estadoSelect">
+      <option value="Pendiente">Pendiente</option>
+      <option value="En Proceso">En Proceso</option>
+      <option value="Finalizado">Finalizado</option>
+    </select>
+     <div class="panel"></div>
+    <button onclick="agregarTarea()">Agregar</button>
+    
+  </div>
+
+  <div class="tarjetas" id="listaTareas">
+    <!-- Aquí aparecerán las tareas -->
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
